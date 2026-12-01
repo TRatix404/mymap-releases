@@ -1,0 +1,4 @@
+# 红线：本仓库只允许 README，任何源码/文档/产物一律不得入库
+/*
+!/README.md
+!/.gitignore
